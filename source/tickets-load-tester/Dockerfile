@@ -1,4 +1,4 @@
-FROM docker.io/grafana/xk6:latest AS builder
+FROM docker.io/grafana/xk6:latest@sha256:b2bd5cc79adfd1c3327987ef8f27d2d5c96522ec68bdb1ebb3b94214e6aa1c6c AS builder
 
 # Build the xk6 binary with the required extensions
 RUN xk6 build --with github.com/grafana/xk6-faker@latest
